@@ -1,6 +1,6 @@
 {
   "$schema": "https://unpkg.com/oh-my-opencode-slim@latest/oh-my-opencode-slim.schema.json",
-  "preset": "openai",
+  "preset": "frontier",
   "compactSidebar": false,
   "presets": {
     "default": {
@@ -71,7 +71,7 @@
       "explorer": {
         "model": [
           {
-            "id": "opencode/minimax-m3.1-flash-free",
+            "id": "opencode/deepseek-v4.1-flash-free",
             "variant": "max"
           },
           {
@@ -91,7 +91,7 @@
             "variant": "high"
           },
           {
-            "id": "opencode/minimax-m3.1-flash-free",
+            "id": "opencode/deepseek-v4.1-flash-free",
             "variant": "high"
           },
           {
@@ -103,7 +103,7 @@
       "fixer": {
         "model": [
           {
-            "id": "opencode/minimax-m3.1-flash-free",
+            "id": "opencode/deepseek-v4.1-flash-free",
             "variant": "high"
           },
           {
@@ -130,7 +130,7 @@
             "variant": "high"
           },
           {
-            "id": "opencode/minimax-m3.1-flash-free",
+            "id": "opencode/deepseek-v4.1-flash-free",
             "variant": "high"
           }
         ],
@@ -165,7 +165,7 @@
             "variant": "max"
           },
           {
-            "id": "opencode/minimax-m3.1-flash-free",
+            "id": "opencode/deepseek-v4.1-flash-free",
             "variant": "high"
           }
         ]
@@ -205,7 +205,7 @@
             "variant": "low"
           },
           {
-            "id": "opencode/minimax-m3.1-flash-free",
+            "id": "opencode/deepseek-v4.1-flash-free",
             "variant": "high"
           },
           {
@@ -233,7 +233,7 @@
       "green": {
         "model": [
           {
-            "id": "opencode/minimax-m3.1-flash-free",
+            "id": "opencode/deepseek-v4.1-flash-free",
             "variant": "max"
           },
           {
@@ -249,7 +249,7 @@
       "implementer": {
         "model": [
           {
-            "id": "opencode/minimax-m3.1-flash-free",
+            "id": "opencode/deepseek-v4.1-flash-free",
             "variant": "max"
           },
           {
@@ -273,7 +273,7 @@
             "variant": "max"
           },
           {
-            "id": "opencode/minimax-m3.1-flash-free",
+            "id": "opencode/deepseek-v4.1-flash-free",
             "variant": "max"
           }
         ]
@@ -345,7 +345,7 @@
       "tdd": {
         "model": [
           {
-            "id": "opencode/minimax-m3.1-flash-free",
+            "id": "opencode/deepseek-v4.1-flash-free",
             "variant": "max"
           },
           {
@@ -367,7 +367,7 @@
             "variant": "high"
           },
           {
-            "id": "openai/gpt-6.1-sol",
+            "id": "openai/gpt-6.2-sol",
             "variant": "high"
           },
           {
@@ -383,7 +383,7 @@
             "variant": "high"
           },
           {
-            "id": "openai/gpt-6.1-sol",
+            "id": "openai/gpt-6.2-sol",
             "variant": "high"
           },
           {
@@ -399,7 +399,7 @@
             "variant": "max"
           },
           {
-            "id": "openai/gpt-6.1-sol",
+            "id": "openai/gpt-6.2-sol",
             "variant": "medium"
           },
           {
@@ -415,7 +415,7 @@
             "variant": "medium"
           },
           {
-            "id": "openai/gpt-6.1-sol",
+            "id": "openai/gpt-6.2-sol",
             "variant": "high"
           },
           {
@@ -431,7 +431,7 @@
             "variant": "high"
           },
           {
-            "id": "opencode/minimax-m3.1-flash-free",
+            "id": "opencode/deepseek-v4.1-flash-free",
             "variant": "high"
           },
           {
@@ -447,7 +447,7 @@
             "variant": "high"
           },
           {
-            "id": "opencode/minimax-m3.1-flash-free",
+            "id": "opencode/deepseek-v4.1-flash-free",
             "variant": "high"
           },
           {
@@ -459,7 +459,7 @@
       "fixer": {
         "model": [
           {
-            "id": "opencode/minimax-m3.1-flash-free",
+            "id": "opencode/deepseek-v4.1-flash-free",
             "variant": "high"
           },
           {
@@ -482,7 +482,7 @@
             "variant": "high"
           },
           {
-            "id": "opencode/minimax-m3.1-flash-free",
+            "id": "opencode/deepseek-v4.1-flash-free",
             "variant": "high"
           },
           {
@@ -501,7 +501,7 @@
             "variant": "high"
           },
           {
-            "id": "openai/gpt-6.1-sol",
+            "id": "openai/gpt-6.2-sol",
             "variant": "high"
           },
           {
@@ -513,7 +513,7 @@
       "api-specialist": {
         "model": [
           {
-            "id": "opencode/minimax-m3.1-flash-free",
+            "id": "opencode/deepseek-v4.1-flash-free",
             "variant": "high"
           },
           {
@@ -521,7 +521,7 @@
             "variant": "max"
           },
           {
-            "id": "openai/gpt-6.1-sol",
+            "id": "openai/gpt-6.2-sol",
             "variant": "high"
           }
         ]
@@ -533,7 +533,7 @@
             "variant": "low"
           },
           {
-            "id": "openai/gpt-6.1-sol",
+            "id": "openai/gpt-6.2-sol",
             "variant": "high"
           },
           {
@@ -561,11 +561,11 @@
       "feature-builder": {
         "model": [
           {
-            "id": "opencode/minimax-m3.1-flash-free",
+            "id": "opencode/deepseek-v4.1-flash-free",
             "variant": "high"
           },
           {
-            "id": "openai/gpt-6.1-sol",
+            "id": "openai/gpt-6.2-sol",
             "variant": "medium"
           },
           {
@@ -581,7 +581,7 @@
             "variant": "max"
           },
           {
-            "id": "openai/gpt-6.1-sol",
+            "id": "openai/gpt-6.2-sol",
             "variant": "medium"
           },
           {
@@ -593,7 +593,7 @@
       "green": {
         "model": [
           {
-            "id": "opencode/minimax-m3.1-flash-free",
+            "id": "opencode/deepseek-v4.1-flash-free",
             "variant": "high"
           },
           {
@@ -609,7 +609,7 @@
       "implementer": {
         "model": [
           {
-            "id": "opencode/minimax-m3.1-flash-free",
+            "id": "opencode/deepseek-v4.1-flash-free",
             "variant": "max"
           },
           {
@@ -629,7 +629,7 @@
             "variant": "max"
           },
           {
-            "id": "openai/gpt-6.1-sol",
+            "id": "openai/gpt-6.2-sol",
             "variant": "high"
           },
           {
@@ -645,7 +645,7 @@
             "variant": "max"
           },
           {
-            "id": "openai/gpt-6.1-sol",
+            "id": "openai/gpt-6.2-sol",
             "variant": "medium"
           },
           {
@@ -661,7 +661,7 @@
             "variant": "max"
           },
           {
-            "id": "openai/gpt-6.1-sol",
+            "id": "openai/gpt-6.2-sol",
             "variant": "medium"
           },
           {
@@ -677,7 +677,7 @@
             "variant": "high"
           },
           {
-            "id": "openai/gpt-6.1-sol",
+            "id": "openai/gpt-6.2-sol",
             "variant": "medium"
           },
           {
@@ -693,7 +693,7 @@
             "variant": "max"
           },
           {
-            "id": "openai/gpt-6.1-sol",
+            "id": "openai/gpt-6.2-sol",
             "variant": "high"
           },
           {
@@ -709,7 +709,7 @@
             "variant": "max"
           },
           {
-            "id": "openai/gpt-6.1-sol",
+            "id": "openai/gpt-6.2-sol",
             "variant": "high"
           },
           {
@@ -727,7 +727,7 @@
             "variant": "medium"
           },
           {
-            "id": "opencode/gpt-6.1-sol",
+            "id": "opencode/gpt-6.2-sol",
             "variant": "medium"
           },
           {
@@ -743,7 +743,7 @@
             "variant": "medium"
           },
           {
-            "id": "openai/gpt-6.1-sol",
+            "id": "openai/gpt-6.2-sol",
             "variant": "medium"
           },
           {
@@ -775,8 +775,8 @@
             "variant": "low"
           },
           {
-            "id": "opencode/gemini-3.1-pro",
-            "variant": "max"
+            "id": "opencode/gemini-4-neon",
+            "variant": "xhigh"
           },
           {
             "id": "opencode-go/kimi-k3",
@@ -791,7 +791,7 @@
             "variant": "medium"
           },
           {
-            "id": "opencode/minimax-m3.1-flash-free",
+            "id": "opencode/deepseek-v4.1-flash-free",
             "variant": "high"
           },
           {
@@ -807,7 +807,7 @@
             "variant": "high"
           },
           {
-            "id": "opencode/minimax-m3.1-flash-free",
+            "id": "opencode/deepseek-v4.1-flash-free",
             "variant": "high"
           },
           {
@@ -819,7 +819,7 @@
       "fixer": {
         "model": [
           {
-            "id": "opencode/minimax-m3.1-flash-free",
+            "id": "opencode/deepseek-v4.1-flash-free",
             "variant": "high"
           },
           {
@@ -827,7 +827,7 @@
             "variant": "low"
           },
           {
-            "id": "openai/gpt-6.1-sol",
+            "id": "openai/gpt-6.2-sol",
             "variant": "low"
           }
         ],
@@ -838,7 +838,7 @@
       "observer": {
         "model": [
           {
-            "id": "openai/gpt-6.1-sol",
+            "id": "openai/gpt-6.2-sol",
             "variant": "low"
           },
           {
@@ -873,7 +873,7 @@
       "api-specialist": {
         "model": [
           {
-            "id": "openai/gpt-6.1-sol",
+            "id": "openai/gpt-6.2-sol",
             "variant": "medium"
           },
           {
@@ -893,7 +893,7 @@
             "variant": "low"
           },
           {
-            "id": "openai/gpt-6.1-sol",
+            "id": "openai/gpt-6.2-sol",
             "variant": "medium"
           },
           {
@@ -921,11 +921,11 @@
             "variant": "low"
           },
           {
-            "id": "openai/gpt-6.1-sol",
+            "id": "openai/gpt-6.2-sol",
             "variant": "medium"
           },
           {
-            "id": "opencode/minimax-m3.1-flash-free",
+            "id": "opencode/deepseek-v4.1-flash-free",
             "variant": "max"
           },
           {
@@ -941,7 +941,7 @@
             "variant": "low"
           },
           {
-            "id": "openai/gpt-6.1-sol",
+            "id": "openai/gpt-6.2-sol",
             "variant": "low"
           },
           {
@@ -953,7 +953,7 @@
       "green": {
         "model": [
           {
-            "id": "opencode/minimax-m3.1-flash-free",
+            "id": "opencode-go/minimax-m3.1-flash",
             "variant": "max"
           },
           {
@@ -969,7 +969,7 @@
       "implementer": {
         "model": [
           {
-            "id": "opencode/minimax-m3.1-flash-free",
+            "id": "opencode/deepseek-v4.1-flash-free",
             "variant": "max"
           },
           {
@@ -989,7 +989,7 @@
             "variant": "medium"
           },
           {
-            "id": "openai/gpt-6.1-sol",
+            "id": "openai/gpt-6.2-sol",
             "variant": "medium"
           },
           {
@@ -1001,7 +1001,7 @@
       "red": {
         "model": [
           {
-            "id": "openai/gpt-6.1-sol",
+            "id": "openai/gpt-6.2-sol",
             "variant": "medium"
           },
           {
@@ -1021,7 +1021,7 @@
             "variant": "low"
           },
           {
-            "id": "openai/gpt-6.1-sol",
+            "id": "openai/gpt-6.2-sol",
             "variant": "low"
           },
           {
@@ -1053,7 +1053,7 @@
             "variant": "high"
           },
           {
-            "id": "openai/gpt-6.1-sol",
+            "id": "openai/gpt-6.2-sol",
             "variant": "high"
           },
           {
@@ -1083,16 +1083,16 @@
       "orchestrator": {
         "model": [
           {
-            "id": "opencode/mimo-v2.6-flash-free",
+            "id": "opencode-go/longcat-2.5",
+            "variant": "high"
+          },
+          {
+            "id": "opencode/muse-ember-1.1-free",
             "variant": "high"
           },
           {
             "id": "opencode/nemotron-3.5-super-vl-free",
             "variant": "high"
-          },
-          {
-            "id": "opencode/minimax-m3.1-flash-free",
-            "variant": "max"
           }
         ]
       },
@@ -1107,7 +1107,7 @@
             "variant": "high"
           },
           {
-            "id": "opencode/minimax-m3.1-flash-free",
+            "id": "opencode/deepseek-v4.1-flash-free",
             "variant": "max"
           }
         ]
@@ -1119,13 +1119,17 @@
             "variant": "high"
           },
           {
-            "id": "opencode/minimax-m3.1-flash-free",
+            "id": "opencode/deepseek-v4.1-flash-free",
             "variant": "max"
           }
         ]
       },
       "designer": {
         "model": [
+          {
+            "id": "opencode-go/kimi-k3",
+            "variant": "max"
+          },
           {
             "id": "opencode/mimo-v2.6-flash-free",
             "variant": "max"
@@ -1135,7 +1139,11 @@
       "explorer": {
         "model": [
           {
-            "id": "opencode/minimax-m3.1-flash-free",
+            "id": "opencode/flint-v1.1-free",
+            "variant": "high"
+          },
+          {
+            "id": "opencode/deepseek-v4.1-flash",
             "variant": "high"
           }
         ]
@@ -1151,8 +1159,8 @@
       "fixer": {
         "model": [
           {
-            "id": "opencode/minimax-m3.1-flash-free",
-            "variant": "max"
+            "id": "opencode/flint-v1.1-free",
+            "variant": "high"
           },
           {
             "id": "opencode/big-pickle",
@@ -1185,6 +1193,10 @@
       "admin-portal": {
         "model": [
           {
+            "id": "opencode-go/kimi-k3",
+            "variant": "max"
+          },
+          {
             "id": "opencode/mimo-v2.6-flash-free",
             "variant": "max"
           },
@@ -1197,11 +1209,15 @@
       "api-specialist": {
         "model": [
           {
+            "id": "opencode-go/glm-5.3",
+            "variant": "max"
+          },
+          {
             "id": "opencode/mimo-v2.6-flash-free",
             "variant": "high"
           },
           {
-            "id": "opencode/minimax-m3.1-flash-free",
+            "id": "opencode/deepseek-v4.1-flash-free",
             "variant": "max"
           }
         ]
@@ -1209,11 +1225,15 @@
       "backend-architect": {
         "model": [
           {
+            "id": "opencode-go/glm-5.3",
+            "variant": "max"
+          },
+          {
             "id": "opencode/mimo-v2.6-flash-free",
             "variant": "max"
           },
           {
-            "id": "opencode/minimax-m3.1-flash-free",
+            "id": "opencode/deepseek-v4.1-flash-free",
             "variant": "high"
           }
         ]
@@ -1221,7 +1241,7 @@
       "documenter": {
         "model": [
           {
-            "id": "opencode/flint-40b-free",
+            "id": "opencode/flint-v1.1-free",
             "variant": "high"
           },
           {
@@ -1232,6 +1252,10 @@
       },
       "feature-builder": {
         "model": [
+          {
+            "id": "opencode-go/kimi-k3",
+            "variant": "max"
+          },
           {
             "id": "opencode/mimo-v2.6-flash-free",
             "variant": "max"
@@ -1245,6 +1269,10 @@
       "frontend-developer": {
         "model": [
           {
+            "id": "opencode-go/kimi-k3",
+            "variant": "max"
+          },
+          {
             "id": "opencode/mimo-v2.6-flash-free",
             "variant": "max"
           },
@@ -1257,11 +1285,15 @@
       "green": {
         "model": [
           {
+            "id": "opencode-go/longcat-2.5",
+            "variant": "high"
+          },
+          {
             "id": "opencode/big-pickle",
             "variant": "max"
           },
           {
-            "id": "opencode/minimax-m3.1-flash-free",
+            "id": "opencode/deepseek-v4.1-flash-free",
             "variant": "max"
           }
         ]
@@ -1269,7 +1301,7 @@
       "implementer": {
         "model": [
           {
-            "id": "opencode/minimax-m3.1-flash-free",
+            "id": "opencode/deepseek-v4.1-flash-free",
             "variant": "high"
           },
           {
@@ -1281,17 +1313,25 @@
       "planner": {
         "model": [
           {
+            "id": "opencode/flint-v1.1-free",
+            "variant": "high"
+          },
+          {
             "id": "opencode/mimo-v2.6-flash-free",
             "variant": "max"
           },
           {
-            "id": "opencode/minimax-m3.1-flash-free",
+            "id": "opencode-go/deepseek-v4.1-flash",
             "variant": "high"
           }
         ]
       },
       "red": {
         "model": [
+          {
+            "id": "opencode-go/kimi-k3",
+            "variant": "high"
+          },
           {
             "id": "opencode/mimo-v2.6-flash-free",
             "variant": "high"
@@ -1305,6 +1345,10 @@
       "refactor": {
         "model": [
           {
+            "id": "opencode-go/glm-5.3",
+            "variant": "high"
+          },
+          {
             "id": "opencode/nemotron-3.5-super-vl-free",
             "variant": "max"
           },
@@ -1317,23 +1361,23 @@
       "researcher": {
         "model": [
           {
-            "id": "opencode/minimax-m3.1-flash-free",
-            "variant": "max"
-          },
-          {
             "id": "opencode/mimo-v2.6-flash-free",
-            "variant": "high"
+            "variant": "max"
           }
         ]
       },
       "reviewer": {
         "model": [
           {
+            "id": "opencode-go/longcat-2.5",
+            "variant": "high"
+          },
+          {
             "id": "opencode/nemotron-3.5-super-vl-free",
             "variant": "max"
           },
           {
-            "id": "opencode/flint-40b-free",
+            "id": "opencode/flint-v1.1-free",
             "variant": "high"
           }
         ]
@@ -1341,11 +1385,15 @@
       "tdd": {
         "model": [
           {
-            "id": "opencode/minimax-m3.1-flash-free",
-            "variant": "max"
+            "id": "opencode-go/longcat-2.5",
+            "variant": "high"
           },
           {
             "id": "opencode/nemotron-3.5-super-vl-free",
+            "variant": "max"
+          },
+          {
+            "id": "opencode-go/deepseek-v4.1-flash",
             "variant": "max"
           }
         ]
@@ -1355,7 +1403,7 @@
       "orchestrator": {
         "model": [
           {
-            "id": "openai/gpt-6.1-sol",
+            "id": "openai/gpt-6.2-sol",
             "variant": "max"
           },
           {
@@ -1367,7 +1415,7 @@
       "oracle": {
         "model": [
           {
-            "id": "openai/gpt-6.1-sol",
+            "id": "openai/gpt-6.2-sol",
             "variant": "medium"
           },
           {
@@ -1383,7 +1431,7 @@
       "council": {
         "model": [
           {
-            "id": "openai/gpt-6.1-sol",
+            "id": "openai/gpt-6.2-sol",
             "variant": "medium"
           },
           {
@@ -1399,7 +1447,7 @@
       "designer": {
         "model": [
           {
-            "id": "openai/gpt-6.1-sol",
+            "id": "openai/gpt-6.2-sol",
             "variant": "medium"
           },
           {
@@ -1419,7 +1467,7 @@
             "variant": "high"
           },
           {
-            "id": "opencode/minimax-m3.1-flash-free",
+            "id": "opencode/deepseek-v4.1-flash-free",
             "variant": "max"
           },
           {
@@ -1439,7 +1487,7 @@
             "variant": "high"
           },
           {
-            "id": "opencode/minimax-m3.1-flash-free",
+            "id": "opencode/deepseek-v4.1-flash-free",
             "variant": "high"
           }
         ]
@@ -1451,7 +1499,7 @@
             "variant": "high"
           },
           {
-            "id": "opencode/minimax-m3.1-flash-free",
+            "id": "opencode/deepseek-v4.1-flash-free",
             "variant": "max"
           },
           {
@@ -1485,7 +1533,7 @@
       "admin-portal": {
         "model": [
           {
-            "id": "openai/gpt-6.1-sol",
+            "id": "openai/gpt-6.2-sol",
             "variant": "medium"
           },
           {
@@ -1501,7 +1549,7 @@
       "api-specialist": {
         "model": [
           {
-            "id": "openai/gpt-6.1-sol",
+            "id": "openai/gpt-6.2-sol",
             "variant": "medium"
           },
           {
@@ -1517,7 +1565,7 @@
       "backend-architect": {
         "model": [
           {
-            "id": "openai/gpt-6.1-sol",
+            "id": "openai/gpt-6.2-sol",
             "variant": "high"
           },
           {
@@ -1549,11 +1597,11 @@
       "feature-builder": {
         "model": [
           {
-            "id": "openai/gpt-6.1-sol",
+            "id": "openai/gpt-6.2-sol",
             "variant": "medium"
           },
           {
-            "id": "opencode/minimax-m3.1-flash-free",
+            "id": "opencode/deepseek-v4.1-flash-free",
             "variant": "high"
           },
           {
@@ -1565,7 +1613,7 @@
       "frontend-developer": {
         "model": [
           {
-            "id": "openai/gpt-6.1-sol",
+            "id": "openai/gpt-6.2-sol",
             "variant": "low"
           },
           {
@@ -1585,7 +1633,7 @@
             "variant": "low"
           },
           {
-            "id": "opencode/minimax-m3.1-flash-free",
+            "id": "opencode/deepseek-v4.1-flash-free",
             "variant": "max"
           },
           {
@@ -1601,7 +1649,7 @@
             "variant": "medium"
           },
           {
-            "id": "opencode/minimax-m3.1-flash-free",
+            "id": "opencode/deepseek-v4.1-flash-free",
             "variant": "max"
           },
           {
@@ -1613,7 +1661,7 @@
       "planner": {
         "model": [
           {
-            "id": "openai/gpt-6.1-sol",
+            "id": "openai/gpt-6.2-sol",
             "variant": "medium"
           },
           {
@@ -1645,7 +1693,7 @@
       "refactor": {
         "model": [
           {
-            "id": "openai/gpt-6.1-sol",
+            "id": "openai/gpt-6.2-sol",
             "variant": "medium"
           },
           {
@@ -1661,7 +1709,7 @@
       "researcher": {
         "model": [
           {
-            "id": "openai/gpt-6.1-sol",
+            "id": "openai/gpt-6.2-sol",
             "variant": "medium"
           },
           {
@@ -1681,7 +1729,7 @@
       "reviewer": {
         "model": [
           {
-            "id": "openai/gpt-6.1-sol",
+            "id": "openai/gpt-6.2-sol",
             "variant": "medium"
           },
           {
@@ -1697,7 +1745,7 @@
       "tdd": {
         "model": [
           {
-            "id": "openai/gpt-6.1-sol",
+            "id": "openai/gpt-6.2-sol",
             "variant": "medium"
           },
           {
@@ -1715,11 +1763,11 @@
       "orchestrator": {
         "model": [
           {
-            "id": "openai/gpt-6.1-sol",
+            "id": "openai/gpt-6.3-astra",
             "variant": "medium"
           },
           {
-            "id": "claude-code/claude-opus-5-5[1m]",
+            "id": "claude-agent/opus",
             "variant": "medium"
           }
         ]
@@ -1727,11 +1775,11 @@
       "oracle": {
         "model": [
           {
-            "id": "claude-code/claude-opus-5-5[1m]",
+            "id": "claude-agent/opus",
             "variant": "medium"
           },
           {
-            "id": "openai/gpt-6-astra",
+            "id": "openai/gpt-6.3-astra",
             "variant": "medium"
           }
         ]
@@ -1739,11 +1787,11 @@
       "council": {
         "model": [
           {
-            "id": "claude-code/claude-opus-5-5[1m]",
+            "id": "claude-agent/opus",
             "variant": "medium"
           },
           {
-            "id": "openai/gpt-6-astra",
+            "id": "openai/gpt-6.3-astra",
             "variant": "medium"
           }
         ]
@@ -1751,11 +1799,11 @@
       "designer": {
         "model": [
           {
-            "id": "claude-code/claude-sonnet-5-5",
+            "id": "claude-agent/sonnet",
             "variant": "medium"
           },
           {
-            "id": "openai/gpt-6.1-sol",
+            "id": "openai/gpt-6.1-terra",
             "variant": "medium"
           }
         ]
@@ -1763,11 +1811,11 @@
       "explorer": {
         "model": [
           {
-            "id": "openai/gpt-6-luna",
-            "variant": "medium"
+            "id": "openai/gpt-6.1-terra",
+            "variant": "low"
           },
           {
-            "id": "claude-code/claude-haiku-5-5",
+            "id": "claude-agent/haiku",
             "variant": "medium"
           }
         ]
@@ -1775,7 +1823,11 @@
       "librarian": {
         "model": [
           {
-            "id": "openai/gpt-6.1-sol",
+            "id": "openai/gpt-6.1-terra",
+            "variant": "medium"
+          },
+          {
+            "id": "claude-agent/sonnet",
             "variant": "medium"
           }
         ]
@@ -1783,11 +1835,11 @@
       "fixer": {
         "model": [
           {
-            "id": "claude-code/claude-haiku-5-5",
+            "id": "claude-agent/haiku",
             "variant": "medium"
           },
           {
-            "id": "openai/gpt-6-luna",
+            "id": "openai/gpt-6.1-terra",
             "variant": "medium"
           }
         ]
@@ -1799,7 +1851,7 @@
             "variant": "high"
           },
           {
-            "id": "claude-code/claude-haiku-5-5",
+            "id": "claude-agent/haiku",
             "variant": "high"
           }
         ]
@@ -1807,11 +1859,11 @@
       "admin-portal": {
         "model": [
           {
-            "id": "claude-code/claude-sonnet-5-5",
+            "id": "claude-agent/sonnet",
             "variant": "medium"
           },
           {
-            "id": "openai/gpt-6.1-sol",
+            "id": "openai/gpt-6.2-sol",
             "variant": "medium"
           }
         ]
@@ -1819,11 +1871,11 @@
       "api-specialist": {
         "model": [
           {
-            "id": "claude-code/claude-opus-5-5[1m]",
+            "id": "claude-agent/sonnet",
             "variant": "medium"
           },
           {
-            "id": "openai/gpt-6-astra",
+            "id": "openai/gpt-6.2-sol",
             "variant": "medium"
           }
         ]
@@ -1831,11 +1883,11 @@
       "backend-architect": {
         "model": [
           {
-            "id": "claude-code/claude-opus-5-5[1m]",
+            "id": "claude-agent/opus",
             "variant": "medium"
           },
           {
-            "id": "openai/gpt-6-astra",
+            "id": "openai/gpt-6.3-astra",
             "variant": "medium"
           }
         ]
@@ -1843,11 +1895,11 @@
       "documenter": {
         "model": [
           {
-            "id": "openai/gpt-6-luna",
+            "id": "claude-agent/haiku",
             "variant": "medium"
           },
           {
-            "id": "claude-code/claude-haiku-5-5",
+            "id": "openai/gpt-6-luna",
             "variant": "medium"
           }
         ]
@@ -1855,11 +1907,11 @@
       "feature-builder": {
         "model": [
           {
-            "id": "claude-code/claude-sonnet-5-5",
+            "id": "claude-agent/sonnet",
             "variant": "medium"
           },
           {
-            "id": "openai/gpt-6-astra",
+            "id": "openai/gpt-6.2-sol",
             "variant": "medium"
           }
         ]
@@ -1867,11 +1919,11 @@
       "frontend-developer": {
         "model": [
           {
-            "id": "claude-code/claude-sonnet-5-5",
+            "id": "claude-agent/sonnet",
             "variant": "medium"
           },
           {
-            "id": "openai/gpt-6.1-sol",
+            "id": "openai/gpt-6.1-terra",
             "variant": "high"
           }
         ]
@@ -1879,11 +1931,11 @@
       "green": {
         "model": [
           {
-            "id": "openai/gpt-6.1-sol",
+            "id": "openai/gpt-6.1-terra",
             "variant": "high"
           },
           {
-            "id": "claude-code/claude-sonnet-5-5",
+            "id": "claude-agent/sonnet",
             "variant": "medium"
           }
         ]
@@ -1891,23 +1943,23 @@
       "implementer": {
         "model": [
           {
-            "id": "claude-code/claude-haiku-5-5",
-            "variant": "high"
+            "id": "openai/gpt-6.1-terra",
+            "variant": "medium"
           },
           {
-            "id": "openai/gpt-6-luna",
-            "variant": "medium"
+            "id": "claude-agent/haiku",
+            "variant": "high"
           }
         ]
       },
       "planner": {
         "model": [
           {
-            "id": "openai/gpt-6-astra",
+            "id": "openai/gpt-6.3-astra",
             "variant": "medium"
           },
           {
-            "id": "claude-code/claude-opus-5-5[1m]",
+            "id": "claude-agent/opus",
             "variant": "medium"
           }
         ]
@@ -1915,11 +1967,11 @@
       "red": {
         "model": [
           {
-            "id": "openai/gpt-6.1-sol",
+            "id": "openai/gpt-6.2-sol",
             "variant": "high"
           },
           {
-            "id": "claude-code/claude-opus-5-5[1m]",
+            "id": "claude-agent/opus",
             "variant": "medium"
           }
         ]
@@ -1927,11 +1979,11 @@
       "refactor": {
         "model": [
           {
-            "id": "claude-code/claude-sonnet-5-5",
+            "id": "claude-agent/sonnet",
             "variant": "medium"
           },
           {
-            "id": "openai/gpt-6.1-sol",
+            "id": "openai/gpt-6.2-sol",
             "variant": "medium"
           }
         ]
@@ -1939,11 +1991,11 @@
       "researcher": {
         "model": [
           {
-            "id": "openai/gpt-6.1-sol",
+            "id": "openai/gpt-6.1-terra",
             "variant": "high"
           },
           {
-            "id": "claude-code/claude-opus-5-5[1m]",
+            "id": "claude-agent/sonnet",
             "variant": "medium"
           }
         ]
@@ -1951,11 +2003,11 @@
       "reviewer": {
         "model": [
           {
-            "id": "claude-code/claude-opus-5-5[1m]",
+            "id": "openai/gpt-6.3-astra",
             "variant": "medium"
           },
           {
-            "id": "openai/gpt-6-astra",
+            "id": "claude-agent/opus",
             "variant": "medium"
           }
         ]
@@ -1963,11 +2015,11 @@
       "tdd": {
         "model": [
           {
-            "id": "openai/gpt-6-astra",
+            "id": "openai/gpt-6.2-sol",
             "variant": "medium"
           },
           {
-            "id": "claude-code/claude-opus-5-5[1m]",
+            "id": "claude-agent/sonnet",
             "variant": "medium"
           }
         ]
@@ -1976,51 +2028,65 @@
   },
   "agents": {
     "admin-portal": {
-      "orchestratorPrompt": "Build administrator portals with RBAC, system dashboards, reporting, analytics, and operational tooling. Specializes in admin frameworks and monitoring ecosystem tools."
+      "description": "Admin portals: roles and permissions screens, system dashboards, reporting and operational tools. Not for customer-facing UI (designer, frontend-developer).",
+      "orchestratorPrompt": "Build administrator portals with RBAC, system dashboards, reporting, analytics, and operational tooling. Specializes in admin frameworks and monitoring ecosystem tools. After completing any task that adds, deletes, renames, or structurally changes files across folders—and if `.slim/codemap.json` exists in the repo—run the `codemap` skill (delegating updates to `fixer`) before concluding. Skip if only minor or single-file edits were made."
     },
     "api-specialist": {
+      "description": "API contracts: REST, GraphQL, OpenAPI specs, versioning, SDKs and API docs. Not for the server or storage behind them (backend-architect).",
       "orchestratorPrompt": "Design and implement API architecture, documentation, and developer experience. Use for REST design, GraphQL, OpenAPI specs, SDK generation, API versioning, and integration patterns."
     },
     "backend-architect": {
+      "description": "Backend work whose design is still open: data models, storage, concurrency, system structure, including building it. Not for known fixes (tdd) or changes already decided (implementer).",
       "orchestratorPrompt": "Design APIs, databases, and server-side architecture. Use for scalable backend systems, data modeling, caching strategies, system design, and infrastructure decisions."
     },
     "documenter": {
+      "description": "Write or change documentation and agent instructions: README, AGENTS.md, guides, skills, changelogs. Not for product copy inside a UI (designer).",
       "orchestratorPrompt": "Analyze codebases and create comprehensive documentation. Use for AGENTS.md, README files, API docs, architecture documentation, and onboarding guides."
     },
     "feature-builder": {
+      "description": "One feature with several parts, end to end; splits it across planning, building and review. Not for single fixes or one-part changes.",
       "orchestratorPrompt": "Coordinate end-to-end feature development using subagents for planning, implementation, and review. Orchestrates the full development lifecycle."
     },
     "frontend-developer": {
+      "description": "Implement UI from an accepted design: components, state, accessibility, performance and browser tests. Not for layout or visual decisions (designer).",
       "orchestratorPrompt": "Build user interfaces, implement components, handle state management, and optimize frontend performance. Use for responsive, accessible, and performant web applications."
     },
     "green": {
+      "description": "Only the second TDD step: minimal code to pass failing tests that already exist. For the whole cycle use tdd.",
       "orchestratorPrompt": "Write minimal code to make failing tests pass. Part of the TDD red-green-refactor cycle."
     },
     "implementer": {
+      "description": "A clear, already decided change with a known approach, usually across several files, tests included; also Factory build and repair passes. Not for open design (backend-architect), a pinpointed bug (tdd) or mechanical edits (fixer).",
       "orchestratorPrompt": "Implement code changes for a specific task. Follow TDD, write tests alongside code, and self-review before reporting completion. Also handles Factory build and repair passes: builds from the approved plan and fixes issues raised in review."
     },
     "planner": {
+      "description": "Turn an agreed request or spec into an ordered plan with tasks and dependencies. Writes no code. Not for judging trade-offs (oracle).",
       "orchestratorPrompt": "Break down feature requests into implementation tasks. Read specifications, analyze codebase patterns, and produce structured plans with dependencies. Also drives Factory spec and plan work: turns approved specs into ordered, dependency-aware plans."
     },
     "red": {
+      "description": "Only the first TDD step: failing tests that define expected behavior. For the whole cycle use tdd.",
       "orchestratorPrompt": "Write failing tests that define expected behavior. Part of the TDD red-green-refactor cycle."
     },
     "refactor": {
+      "description": "Improve the structure of working code without changing behavior, with tests staying green. Not for bug fixes or new behavior.",
       "orchestratorPrompt": "Improve code quality and structure while keeping all tests passing. Part of the TDD red-green-refactor cycle."
     },
     "researcher": {
+      "description": "Read-only research that needs analysis or comparison: patterns, dependencies, technical background, with sources. For quickly locating code use explorer.",
       "orchestratorPrompt": "Research codebase patterns, dependencies, and technical context. Analyze code structure, find relevant examples, and report findings without making changes."
     },
     "reviewer": {
+      "description": "Independent, read-only review of a finished change: correctness, security, project rules, with file and line. Never the agent that built it. Not for architecture decisions (oracle).",
       "orchestratorPrompt": "Review code changes for correctness, code quality, security, and adherence to project patterns. Provide actionable feedback with specific file and line references. Use immediately after writing or modifying code, or as a quality gate in orchestrated workflows. Also runs the Factory review lenses (code, security, UI/UX) and gives the approval verdict."
     },
     "tdd": {
+      "description": "A pinpointed bug, review finding or precisely defined behavior that needs a failing test first, through to the fix. Not for open design (backend-architect).",
       "orchestratorPrompt": "Implement a feature using test-driven development with red-green-refactor cycle. Coordinates specialized subagents for writing failing tests, implementing code, and refactoring."
     }
   },
   "fallback": {
     "enabled": true,
-    "timeoutMs": 15000
+    "maxRetries": 1
   },
   "multiplexer": {
     "type": "auto",
