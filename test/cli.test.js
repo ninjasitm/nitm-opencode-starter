@@ -43,6 +43,26 @@ test("shipped oh-my-opencode-slim.jsonc has no temperature and a frontier preset
   assert.ok(slim.presets.frontier);
 });
 
+test("all six presets share the 22-agent roster with non-empty models; custom agents have description and orchestratorPrompt; shipped preset exists", () => {
+  const slim = cli.parseJsonc(fs.readFileSync(path.join(ROOT, "oh-my-opencode-slim.jsonc"), "utf8"));
+  const names = Object.keys(slim.presets).sort();
+  assert.deepStrictEqual(names, ["balanced", "default", "frontier", "high-cost", "low-cost", "openai"]);
+  const roster = Object.keys(slim.presets.default).sort();
+  assert.strictEqual(roster.length, 22);
+  for (const name of names) {
+    assert.deepStrictEqual(Object.keys(slim.presets[name]).sort(), roster, `${name} roster`);
+    for (const agent of roster) {
+      const models = slim.presets[name][agent].model;
+      assert.ok(Array.isArray(models) && models.length > 0, `${name}.${agent} model list`);
+    }
+  }
+  for (const [agent, cfg] of Object.entries(slim.agents)) {
+    assert.ok(cfg.description && cfg.description.trim() !== "", `${agent} description`);
+    assert.ok(cfg.orchestratorPrompt && cfg.orchestratorPrompt.trim() !== "", `${agent} orchestratorPrompt`);
+  }
+  assert.ok(Object.prototype.hasOwnProperty.call(slim.presets, slim.preset), "shipped preset exists");
+});
+
 test("mergeConfig preserves user preset, unions plugins, keeps custom keys, package wins on models", () => {
   const pkg = {
     preset: "default",

@@ -2,6 +2,18 @@
 
 Design decision log for the NITM Opencode Starter. Entries are not dated; they document why decisions were made.
 
+## Unreleased: frontier ships as the preset, agents get descriptions
+
+The shipped `preset` is now `frontier` (it was `openai`). Each `frontier` agent pairs one `claude-agent/*` model with one `openai/*` model, so the preset needs a Claude Agent provider and an OpenAI login. The README says so next to the install steps and explains how to pick another preset.
+
+Every custom agent now has a `description` that says what it is for and which agent to use instead. The README one-liners come from these descriptions. `orchestratorPrompt` stays as the routing hint.
+
+`fallback` uses `maxRetries: 1` in place of `timeoutMs`, because the schema rejects `timeoutMs`.
+
+The model lists changed in every preset. The Claude models in `frontier` moved from `claude-code/*` to `claude-agent/*`. Models marked deprecated on models.dev were replaced: MiniMax M3.1 Flash Free by DeepSeek V4.1 Flash Free (by the paid MiniMax M3.1 Flash on Go), Flint 40B Free by Flint 1.1 Free, LongCat 2.5 Preview Free by LongCat 2.5, Beam Free by Muse Ember 1.1 Free, and Gemini 3.1 Pro by Gemini 4 Neon.
+
+`upgrade` keeps a user's active `preset`. A user who already set one keeps it, and the shipped `frontier` applies only where no `preset` is set.
+
 ## 0.1.4: models refreshed, temperature removed, frontier preset
 
 All `opencode/*` and `opencode-go/*` ids moved to the newest model of the same family and tier; retired ids replaced by current ones. `temperature` is gone from `oh-my-opencode-slim.jsonc` and the `commit-push` command so provider defaults apply. Added the `frontier` preset and moved the `openai` preset to GPT-6 models (the shipped `preset` stays `openai`). `planner`, `implementer` and `reviewer` routing hints now mention Factory spec/plan, build/repair and review/approval work. Custom agent prompt bodies come from `nitm-ai-dev-toolkit`.
